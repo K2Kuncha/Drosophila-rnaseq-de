@@ -34,6 +34,3 @@ Rscript scripts/02_differential_expression.R
 ```
 
 Package versions used are in `results/session_info.txt`.
-
-## Background
-Developed from graduate bioinformatics coursework (2025), then restructured and revised with AI assistance (Claude).
